@@ -1,0 +1,6 @@
+{
+  "name": "DurgaVerse",
+  "description": "An immersive Durga Puja interactive virtual experience with live audio and 3D environment exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
